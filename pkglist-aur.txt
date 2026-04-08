@@ -1,0 +1,13 @@
+google-chrome
+heroic-games-launcher
+intellij-idea-ultimate-edition
+it87-dkms-git
+lib32-vkbasalt
+linux-wallpaperengine-git
+nexusmods-app-bin
+rustdesk
+splix
+spotify
+visual-studio-code-bin
+vkbasalt
+wallust-git
